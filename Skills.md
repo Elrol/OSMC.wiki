@@ -18,10 +18,10 @@ Example:
   }
 }
 ```
-
-`color`: The color of the skill, uses hexadecimal
-`levelFormula`: The formula to determine how much experience is needed for each level
-`expSources`: The list of [ExpSources](https://github.com/Elrol/OSMC/wiki/Exp-Sources)
-`globalChanceDrops`: A map of item ids and the chance of them dropping when gaining any exp for the skill
-`enabled`: Allows the skill to be loaded
+<br>
+`color`: The color of the skill, uses hexadecimal<br>
+`levelFormula`: The formula to determine how much experience is needed for each level<br>
+`expSources`: The list of [ExpSources](https://github.com/Elrol/OSMC/wiki/Exp-Sources)<br>
+`globalChanceDrops`: A map of item ids and the chance of them dropping when gaining any exp for the skill<br>
+`enabled`: Allows the skill to be loaded<br>
 `displayName`: The name of the skill
