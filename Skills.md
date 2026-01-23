@@ -18,7 +18,7 @@ Example:
   }
 }
 ```
-<br>
+
 `color`: The color of the skill, uses hexadecimal<br>
 `levelFormula`: The formula to determine how much experience is needed for each level<br>
 `expSources`: The list of [ExpSources](https://github.com/Elrol/OSMC/wiki/Exp-Sources)<br>
