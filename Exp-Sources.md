@@ -1,4 +1,4 @@
-# Information
+## Information
 Exp Sources are interactions that will grant the player experience in a skill. 
 
 All ExpSources have two fields in common. <br><br>
@@ -7,7 +7,7 @@ All ExpSources have two fields in common. <br><br>
 
 ### Current Minecraft Sources
 
-* Block Break
+* [Block Break](#block-break-exp-source)
 * Block Interaction
 * Consume Food
 * Consume Potion
