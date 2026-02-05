@@ -11,24 +11,24 @@ All ExpSources have two fields in common. <br><br>
 * [Block Interaction](#block-interact-exp-source)
 * [Consume Food](#consume-food-exp-source)
 * [Consume Potion](#consume-potion-exp-source)
-* Craft
-* Enchant
-* Entity Interaction
-* Entity Kill
-* Item Use
-* Potion Brew
-* Villager Trade
+* [Craft](#craft-exp-source)
+* [Enchant](#enchant-exp-source)
+* [Entity Interact](#entity-interact-exp-source)
+* [Entity Kill](#entity-kill-exp-source)
+* [Item Use](#item-use-exp-source)
+* [Potion Brew](#potion-brew-exp-source)
+* [Villager Trade](#villager-trade-exp-source)
 
 ### Current Cobblemon Sources
 
-* Capture
-* Egg Hatch
-* Evolution
-* Fossil Revive
-* Level Up
-* NPC Battle
-* Player Battle
-* Wild Battle
+* [Capture](#capture-exp-source)
+* [Egg Hatch](#egg-hatch-exp-source)
+* [Evolution](#evolution-exp-source)
+* [Fossil Revive](#fossil-revive-exp-source)
+* [Level Up](#level-up-exp-source)
+* [NPC Battle](#npc-battle-exp-source)
+* [Player Battle](#player-battle-exp-source)
+* [Wild Battle](#wild-battle-exp-source)
 
 ## Block Break Exp Source
 This skill grants exp when the player breaks a block that matches a target and the properties.
