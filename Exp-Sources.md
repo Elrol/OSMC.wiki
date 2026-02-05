@@ -8,9 +8,9 @@ All ExpSources have two fields in common. <br><br>
 ### Current Minecraft Sources
 
 * [Block Break](#block-break-exp-source)
-* Block Interaction
-* Consume Food
-* Consume Potion
+* [Block Interaction](#block-interaction-exp-source)
+* [Consume Food](#consume-food-exp-source)
+* [Consume Potion](#consume-potion-exp-source)
 * Craft
 * Enchant
 * Entity Interaction
