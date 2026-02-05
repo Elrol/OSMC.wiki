@@ -1,11 +1,11 @@
-## Information
+# Information
 Exp Sources are interactions that will grant the player experience in a skill. 
 
 All ExpSources have two fields in common. <br><br>
 `expGain`: This is the base amount of exp to give the player for the skill.<br>
 `type`: This is what is used to set which type of ExpSource it is. 
 
-### Current Minecraft Sources
+## Current Minecraft Sources
 
 * [Block Break](#block-break-exp-source)
 * [Block Interaction](#block-interact-exp-source)
@@ -19,7 +19,7 @@ All ExpSources have two fields in common. <br><br>
 * [Potion Brew](#potion-brew-exp-source)
 * [Villager Trade](#villager-trade-exp-source)
 
-### Current Cobblemon Sources
+## Current Cobblemon Sources
 
 * [Capture](#capture-exp-source)
 * [Egg Hatch](#egg-hatch-exp-source)
@@ -29,6 +29,8 @@ All ExpSources have two fields in common. <br><br>
 * [NPC Battle](#npc-battle-exp-source)
 * [Player Battle](#player-battle-exp-source)
 * [Wild Battle](#wild-battle-exp-source)
+
+# Minecraft Exp Sources
 
 ## Block Break Exp Source
 This skill grants exp when the player breaks a block that matches a target and the properties.
@@ -257,6 +259,8 @@ Example (output items):
 >* `three`: Quantity of the received item in the trade
 * `inputItems`: A list of valid items for the player to give to the villager
 * `outputItems`: A list of valid items for the player to receive from the villager
+
+# Cobblemon Exp Sources
 
 ## Capture Exp Source
 Happens when the player catches a valid Pokémon species.
