@@ -298,7 +298,79 @@ Example:
 ```json
 {
   "expGain": 1,
-  "expFormula": "xp + ",
+  "expFormula": "xp + p_stage",
   "type": "osmc:cobblemon_evolution"
 }
 ```
+* `expFormula`: The formula used to calculate the exp the player gets. There are various valid variables:
+> * [Any Pokémon Variables](https://github.com/Elrol/OSMC/wiki/Pokémon-Variables)
+
+## Egg Hatch Exp Source
+Happens whenever the player hatches an egg.
+
+Example:
+```json
+{
+  "expGain": 1,
+  "expFormula": "xp",
+  "type": "osmc:cobblemon_egg_hatch"
+}
+```
+* `expFormula`: The formula used to calculate the exp the player gets. There are various valid variables:
+> * [Any Pokémon Variables](https://github.com/Elrol/OSMC/wiki/Pokémon-Variables)
+
+## Level Up Exp Source
+Fires when the player levels up a Pokémon.
+
+Example:
+```json
+{
+  "expGain": 1,
+  "expFormula": "xp * p_level",
+  "type": "osmc:cobblemon_level_up"
+}
+```
+* `expFormula`: The formula used to calculate the exp the player gets. There are various valid variables:
+> * [Any Pokémon Variables](https://github.com/Elrol/OSMC/wiki/Pokémon-Variables)
+
+## NPC Battle Exp Source
+Fires when the player defeats an NPC.
+
+Example:
+```json
+{
+  "expGain": 1,
+  "expFormula": "xp * p_level",
+  "type": "osmc:cobblemon_npc_battle"
+}
+```
+* `expFormula`: The formula used to calculate the exp the player gets. There are various valid variables:
+> * [Any Pokémon Variables](https://github.com/Elrol/OSMC/wiki/Pokémon-Variables)
+
+## Player Battle Exp Source
+Fires when the player defeats another player.
+
+Example:
+```json
+{
+  "expGain": 1,
+  "expFormula": "xp * p_level",
+  "type": "osmc:cobblemon_player_battle"
+}
+```
+* `expFormula`: The formula used to calculate the exp the player gets. There are various valid variables:
+> * [Any Pokémon Variables](https://github.com/Elrol/OSMC/wiki/Pokémon-Variables)
+
+## Wild Battle Exp Source
+Fires when the player defeats a wild Pokémon.
+
+Example:
+```json
+{
+  "expGain": 1,
+  "expFormula": "xp * p_level",
+  "type": "osmc:cobblemon_wild_battle"
+}
+```
+* `expFormula`: The formula used to calculate the exp the player gets. There are various valid variables:
+> * [Any Pokémon Variables](https://github.com/Elrol/OSMC/wiki/Pokémon-Variables)
