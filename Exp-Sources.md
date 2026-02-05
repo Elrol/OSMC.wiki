@@ -51,7 +51,7 @@ Example:
 * `requiredProperties` : The [block state properties](https://minecraft.wiki/w/Block_states) the block needs to be valid
 
 ## Block Interact Exp Source
-Gives the player exp when they interact with certain blocks
+Gives the player exp when they interact with certain blocks.
 
 Example:
 ```json
@@ -70,7 +70,7 @@ Example:
 * `requiredProperties` : The [block state properties](https://minecraft.wiki/w/Block_states) the block needs to be valid
 
 ## Consume Food Exp Source
-Is trigged when the player eats a valid food item
+Is trigged when the player eats a valid food item.
 
 Example:
 ```json
@@ -88,7 +88,7 @@ Example:
 * `items`: A list of valid items
 
 ## Consume Potion Exp Source
-Happens when the player drinks the specified potion
+Happens when the player drinks the specified potion.
 
 Example:
 ```json
@@ -130,7 +130,7 @@ Example:
 * `items`: A list of valid items
 
 ## Enchant Exp Source
-This happens when the player enchants something with the specified enchants
+This happens when the player enchants something with the specified enchants.
 
 Example:
 ```json
@@ -151,7 +151,7 @@ Example:
 > * `spent`: The amount of xp levels they used to enchant
 
 ## Entity Interact Exp Source
-Triggers when the player interacts with a valid entity
+Triggers when the player interacts with a valid entity.
 
 Example:
 ```json
@@ -166,7 +166,7 @@ Example:
 * `entities`: A list of valid entities
 
 ## Entity Kill Exp Source
-Fires when the player kills a valid entity
+Fires when the player kills a valid entity.
 
 Example:
 ```json
@@ -181,7 +181,7 @@ Example:
 * `entities`: A list of valid entities
 
 ## Item Use Exp Source
-Happens when the player uses an item (right clicks the item)
+Happens when the player uses an item (right clicks the item).
 
 Example:
 ```json
@@ -199,7 +199,7 @@ Example:
 * `items`: A list of valid item stacks
 
 ## Potion Brew Exp Source
-Happens when the player is brewing potions
+Happens when the player is brewing potions.
 
 Example:
 ```json
@@ -217,7 +217,7 @@ Example:
 * `ingredients`: A list of valid items needed to be used as potion ingredients
 
 ## Villager Trade Exp Source
-This happens when the player trades with villagers
+This happens when the player trades with villagers.
 
 Example (input items):
 ```json
@@ -257,3 +257,44 @@ Example (output items):
 >* `three`: Quantity of the received item in the trade
 * `inputItems`: A list of valid items for the player to give to the villager
 * `outputItems`: A list of valid items for the player to receive from the villager
+
+## Capture Exp Source
+Happens when the player catches a valid Pokémon species.
+
+Example:
+```json
+{
+  "expGain": 1,
+  "expFormula": "(p_level + ball_modifier * (1 + p_shiny)) * (1 + p_legendary)",
+  "species": [
+    "cobblemon:magikarp"
+  ],
+  "type": "osmc:cobblemon_capture"
+}
+```
+
+Example (No species):
+```json
+{
+  "expGain": 1,
+  "expFormula": "(p_level + ball_modifier * (1 + p_shiny)) * (1 + p_legendary)",
+  "species": [],
+  "type": "osmc:cobblemon_capture"
+}
+```
+* `expFormula`: The formula used to calculate the exp the player gets. There are various valid variables:
+> * `ball_modifier`: The catch rate of the ball used
+> * [Any Pokémon Variables](https://github.com/Elrol/OSMC/wiki/Pokémon-Variables)
+* `species`: A list of valid species. If none is listed, it counts as a default source. Being used if there are no other ExpSources that are valid
+
+## Evolution Exp Source
+Happens whenever a player evolves their Pokémon.
+
+Example:
+```json
+{
+  "expGain": 1,
+  "expFormula": "xp + ",
+  "type": "osmc:cobblemon_evolution"
+}
+```
