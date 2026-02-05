@@ -2,14 +2,14 @@
 This wiki will explain, in as much detail as possible, how to use the OSMC mod on your server.
 
 ## Skills
-The main focus of the mod is the addition of [Skills](https://github.com/Elrol/OSMC/wiki/Skills). 
+The main focus of the mod is the addition of [Skills](https://github.com/Elrol/OSMC/wiki/Skills).<br>
 [Skills](https://github.com/Elrol/OSMC/wiki/Skills) are data driven which allows for a greater range of customization.
 
-The config folder is located in the `root/config/OSMC/` folder.
+The config folder is located in the `root/config/OSMC/` folder.<br>
 The player data for this mod is located in the `root/OSMC/` folder. It contains all of the player's skill info.
 
 ## Commands
-There is one main command `/osmc`
+There is one main command `/osmc`<br>
 The sub commands are:
 * `reload`: Reloads and refreshes the configs and caches for this mod. Just run it after making changes in the OSMC config folder
 * `skill [skill id]`: Shows your skill info for the specified id
