@@ -47,6 +47,64 @@ Example:
   "type": "osmc:block_break"
 }
 ```
-
 * `targets` : A list of valid block ids and block tags
 * `requiredProperties` : The [block state properties](https://minecraft.wiki/w/Block_states) the block needs to be valid
+
+## Block Interact Exp Source
+Gives the player exp when they interact with certain blocks
+
+Example:
+```json
+{
+  "expGain": 1,
+  "targets": [
+    "#cobblemon:apricorns"
+  ],
+  "requiredProperties": {
+    "age": "3"
+  },
+  "type": "osmc:block_interact"
+}
+```
+* `targets`: A list of valid block ids and block tags
+* `requiredProperties` : The [block state properties](https://minecraft.wiki/w/Block_states) the block needs to be valid
+
+## Consume Food Exp Source
+Is trigged when the player eats a valid food item
+
+Example:
+```json
+{
+  "expGain": 1,
+  "items": [
+    {
+      "id": "minecraft:apple",
+      "count": 1
+    }
+  ],
+  "type": "osmc:consume_food"
+}
+```
+* `items`: A list of valid items
+
+## Consume Potion Exp Source
+Happens when the player drinks the specified potion
+
+Example:
+```json
+{
+  "expGain": 1,
+  "effects": [
+    "minecraft:regeneration",
+    "minecraft:instant_health",
+    "minecraft:speed"
+  ],
+  "formula": "xp + duration + amplifier",
+  "type": "osmc:consume_potion"
+}
+```
+* `effects`: A list of valid potion effects
+* `formula`: The formula to calculate the exp this gives. These are valid variables:
+> * `duration`: The length of the effect, in ticks
+> * `amplifier`: The strength of the effect
+> * `xp`: The base exp gain
