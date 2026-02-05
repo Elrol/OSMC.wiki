@@ -2,7 +2,7 @@
 Exp Sources are interactions that will grant the player experience in a skill. 
 
 All ExpSources have two fields in common. <br><br>
-`expGain`: This is the base amount of exp to give the player for the skill<br>
+`expGain`: This is the base amount of exp to give the player for the skill.<br>
 `type`: This is what is used to set which type of ExpSource it is. 
 
 ### Current Minecraft Sources
