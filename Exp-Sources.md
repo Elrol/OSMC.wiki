@@ -108,3 +108,152 @@ Example:
 > * `duration`: The length of the effect, in ticks
 > * `amplifier`: The strength of the effect
 > * `xp`: The base exp gain
+
+## Craft Exp Source
+Triggered when the player crafts a valid item. 
+**They gain the exp for each item crafted, not for each craft. **
+**For example, crafting sticks gives you 4 sticks and will trigger this 4 times.**
+
+Example:
+```json
+{
+  "expGain": 1,
+  "items": [
+    {
+      "id": "minecraft:stick",
+      "count": 1
+    }
+  ],
+  "type": "osmc:craft"
+}
+```
+* `items`: A list of valid items
+
+## Enchant Exp Source
+This happens when the player enchants something with the specified enchants
+
+Example:
+```json
+{
+  "expGain": 1,
+  "expFormula": "xp + (level * 2)",
+  "targets": [
+    "minecraft:mending",
+    "#minecraft:exclusive_set/armor"
+  ],
+  "type": "osmc:enchant"
+}
+```
+* `expFormula`: This is used to calculate how much exp the player gets. It has a couple valid variables:
+> * `xp`: The base expGaim
+> * `level`: The level of the enchantment
+> * `power`: The enchanting power of the table they are using
+> * `spent`: The amount of xp levels they used to enchant
+
+## Entity Interact Exp Source
+Triggers when the player interacts with a valid entity
+
+Example:
+```json
+{
+  "expGain": 1,
+  "entities": [
+    "minecraft:boat"
+  ],
+  "type": "osmc:entity_interact"
+}
+```
+* `entities`: A list of valid entities
+
+## Entity Kill Exp Source
+Fires when the player kills a valid entity
+
+Example:
+```json
+{
+  "expGain": 1,
+  "entities": [
+    "minecraft:pig"
+  ],
+  "type": "osmc:entity_kill"
+}
+```
+* `entities`: A list of valid entities
+
+## Item Use Exp Source
+Happens when the player uses an item (right clicks the item)
+
+Example:
+```json
+{
+  "expGain": 1,
+  "items": [
+    {
+      "id": "minecraft:stick",
+      "count": 1
+    }
+  ],
+  "type": "osmc:item_use"
+}
+```
+* `items`: A list of valid item stacks
+
+## Potion Brew Exp Source
+Happens when the player is brewing potions
+
+Example:
+```json
+{
+  "expGain": 1,
+  "ingredients": [
+    {
+      "id": "minecraft:nether_wart",
+      "count": 1
+    }
+  ],
+  "type": "osmc:potion_brew"
+}
+```
+* `ingredients`: A list of valid items needed to be used as potion ingredients
+
+## Villager Trade Exp Source
+This happens when the player trades with villagers
+
+Example (input items):
+```json
+{
+  "expGain": 1,
+  "expFormula": "xp * (2*one + 1*two + 3*three)",
+  "inputItems": [
+    {
+      "id": "minecraft:emerald",
+      "count": 1
+    }
+  ],
+  "outputItems": [],
+  "type": "osmc:villager_trade"
+}
+```
+
+Example (output items):
+```json
+{
+  "expGain": 2,
+  "expFormula": "xp * (2*one + 1*two + 3*three)",
+  "inputItems": [],
+  "outputItems": [
+    {
+      "id": "minecraft:emerald",
+      "count": 1
+    }
+  ],
+  "type": "osmc:villager_trade"
+}
+```
+* `expFormula`: The formula used to give the player exp. There are a few valid variables:
+> * `xp`: The base expGain
+>* `one`: Quantity of the first item in the trade
+>* `two`: Quantity of the second item from the trade
+>* `three`: Quantity of the received item in the trade
+* `inputItems`: A list of valid items for the player to give to the villager
+* `outputItems`: A list of valid items for the player to receive from the villager
